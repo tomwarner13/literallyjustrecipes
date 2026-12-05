@@ -28,4 +28,4 @@ tags = ['entrees', 'breakfasts']
 4. Melt butter or oil in a large nonstick skillet or griddle over medium heat. When foamy, reduce heat to medium-low and ladle pancake batter on. Cook until bubbles start to form in batter and pancake is golden underneath, about 3 minutes then flip and cook the other side until golden, another 3 minutes. 
 5. Repeat with remaining batter.
 
-Makes roughly 8 servings.
+Makes roughly 8 pancakes.
