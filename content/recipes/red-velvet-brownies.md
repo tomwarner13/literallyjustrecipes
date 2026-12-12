@@ -18,7 +18,7 @@ tags = ['desserts']
 - 1/2 cup buttermilk
 - 1 1/2 tsp vanilla extract
 - about 1 tsp red food coloring (optional) [^1]
-- Cream cheese icing
+- [Cream cheese icing](/literallyjustrecipes/recipes/cream-cheese-icing)
 
 !!INS!!
 
