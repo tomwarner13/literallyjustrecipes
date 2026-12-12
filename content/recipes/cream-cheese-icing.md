@@ -12,10 +12,11 @@ tags = ['desserts','components']
 - 3 cups powdered sugar
 - 1 tsp vanilla extract
 - pinch salt
+- Splash of lemon juice (optional)
 
 !!INS!!
 
-1. Beat cream cheese and butter together in a mixer on medium-high speed until combined, 2-3 minutes. Add in the vanilla and salt towards the end so they become incorporated.
+1. Beat cream cheese and butter together in a mixer on medium-high speed until combined, 2-3 minutes. Add in the vanilla, salt, and lemon juice (if using) towards the end so they become incorporated.
 2. Turn the mixer to lower and gradually fold in the sugar, roughly 1 cup at a time, so that it does not fly out.
 3. Once fully incorporated, beat on medium-high for another 1-2 minutes until creamy and smooth. Store refrigerated in an airtight container.
 
