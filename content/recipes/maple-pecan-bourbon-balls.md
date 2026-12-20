@@ -14,7 +14,7 @@ tags = ['desserts']
 - 1/4 cup bourbon
 - 1 tsp vanilla extract
 - 1 tsp kosher salt
-- 1/3 powdered sugar
+- 1/3 cup powdered sugar
 - 1 1/2 cups melting chocolate (good chips are fine if they'll melt), I recommend dark but you can't go wrong
 
 !!INS!!
